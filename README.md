@@ -4,23 +4,22 @@
 ## Screenshots
 
 ## 1. Menu Lowongan
-![Menu Lowongan](C:\Users\cinta\Downloads\lowongan.jpeg)
+![lowongan.jpeg](Screenshots/lowongan.jpeg)
 
 ## 2. Menu Berita
- ![Menu Berita](C:\Users\cinta\Downloads\berita.jpeg)
+![berita.jpeg](Screenshots/berita.jpeg)
 
 ## 3. Menu Perusahaan
-![Menu Perusahaan](C:\Users\cinta\Downloads\perusahaan.jpeg)
+![perusahaan.jpeg](Screenshots/perusahaan.jpeg)
 
 ## 4. Halaman Detail Lowongan
-![Detail Lowongan](C:\Users\cinta\Downloads\detail_lowongan.jpeg)
+![detail_lowongan.jpeg](Screenshots/detail_lowongan.jpeg)
  
 ## 5. Halaman Detail Berita
-![Detail Berita](C:\Users\cinta\Downloads\detail_berita.jpeg)
+![detail_berita.jpeg](Screenshots/detail_berita.jpeg)
 
 ## 6. Halaman Detail Perusahaan
-![Detail Perusahaan](C:\Users\cinta\Downloads\detail_perusahaan.jpeg)
+![detail_perusahaan.jpeg](Screenshots/detail_perusahaan.jpeg)
 
 ## 7. Fitur Tambahan Bookmark
-
-![fitur tersimpan](C:\Users\cinta\Downloads\fitur_tersimpan.jpeg)
+![fitur_tersimpan.jpeg](Screenshots/fitur_tersimpan.jpeg)
